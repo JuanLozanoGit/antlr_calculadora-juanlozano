@@ -66,18 +66,14 @@ java -cp ".:antlr-4.13.1-complete.jar" Calc prueba.txt
 ## Ejemplo de Entrada (`prueba.txt`)
 
 ```python
-# Asignaciones
-a = 5
-b = 10
-c = a + b * 2
-c
+10 + 5
 
-# Paréntesis (Resultado esperado: 30)
-(a + b) * 2
+x = 20
+y = 30
+x + y * 2
 
-# Variables no definidas (devuelven 0)
-z + 10
 
+(10 + 10) / 2
 ```
 
 ---
